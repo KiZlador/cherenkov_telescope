@@ -1,0 +1,61 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Виртуальные окружения
+venv/
+ENV/
+env/
+.venv
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+*.ipynb.bak
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Проектные файлы (не нужны в репо)
+no\ git/
+taiga_project/
+*.zip
+*.tar.gz
+
+# CatBoost артефакты
+catboost_info/
+
+# Временные файлы
+*.tmp
+*.log
+
+# Данные и модели (слишком большие для Git)
+data/
+results/models/
+results/*.pkl
+results/*.pth
